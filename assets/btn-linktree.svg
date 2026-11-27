@@ -1,6 +1,10 @@
-<svg width="108" height="32" viewBox="0 0 108 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0.5" y="0.5" width="107" height="31" rx="6" fill="#21262d" stroke="#30363d" stroke-width="1" />
-  <text x="54" y="20" text-anchor="middle" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">
+<svg width="116" height="32" viewBox="0 0 116 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="115" height="31" rx="6" fill="#21262d" stroke="#30363d" stroke-width="1" />
+  <g transform="translate(14, 9)" stroke="#8b949e" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5.8 8.2a3.1 3.1 0 0 0 4.4 0l1.9-1.9a3.1 3.1 0 0 0-4.4-4.4L6.6 3" />
+    <path d="M8.2 5.8a3.1 3.1 0 0 0-4.4 0L1.9 7.7a3.1 3.1 0 0 0 4.4 4.4L7.4 11" />
+  </g>
+  <text x="36" y="20.5" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">
     Linktree
   </text>
 </svg>
