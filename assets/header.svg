@@ -12,22 +12,22 @@
   <rect x="44" y="44" width="3" height="122" rx="1.5" fill="#4493f8" />
 
   <!-- Eyebrow -->
-  <text x="66" y="60" fill="#4493f8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="2">
+  <text x="66" y="60" fill="#4493f8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.6">
     MUNRAITOO13  //  BELO HORIZONTE, BR
   </text>
 
   <!-- Main name -->
-  <text x="66" y="108" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.6">
+  <text x="66" y="108" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.6">
     Augusto Mendes
   </text>
 
   <!-- Role -->
-  <text x="66" y="138" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400">
+  <text x="66" y="138" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400">
     Back-End &amp; Full-Stack Software Engineer
   </text>
 
   <!-- Subtle bottom metadata -->
-  <text x="66" y="164" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.6">
+  <text x="66" y="164" fill="#6e7681" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" letter-spacing="0.3">
     Scalable APIs · Distributed Systems · Clean Architecture
   </text>
 </svg>

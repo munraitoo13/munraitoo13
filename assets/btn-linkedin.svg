@@ -6,7 +6,7 @@
     <rect x="3.8" y="6.5" width="1.4" height="4.3" rx="0.4" />
     <path d="M6.8 6.5h1.3v0.7c0.35-0.45 0.9-0.8 1.65-0.8 1.15 0 1.85 0.75 1.85 2.1v2.3h-1.4v-2.1c0-0.65-0.3-1.05-0.9-1.05-0.6 0-1.1 0.4-1.1 1.1v2.05H6.8V6.5z" />
   </g>
-  <text x="36" y="20.5" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">
+  <text x="36" y="20.5" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">
     LinkedIn
   </text>
 </svg>
