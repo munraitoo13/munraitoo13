@@ -1,5 +1,5 @@
 <svg width="880" height="210" viewBox="0 0 880 210" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0.5" y="0.5" width="879" height="209" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="879" height="209" rx="6" fill="#151b23" stroke="#30363d" stroke-width="1" />
 
   <!-- Subtle grid dots (top-right) -->
   <g fill="#30363d">
@@ -9,10 +9,10 @@
   </g>
 
   <!-- Left GitHub accent bar -->
-  <rect x="44" y="44" width="3" height="122" rx="1.5" fill="#2f81f7" />
+  <rect x="44" y="44" width="3" height="122" rx="1.5" fill="#4493f8" />
 
   <!-- Eyebrow -->
-  <text x="66" y="60" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="2">
+  <text x="66" y="60" fill="#4493f8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="2">
     MUNRAITOO13  //  BELO HORIZONTE, BR
   </text>
 
