@@ -11,7 +11,6 @@
 ### At a Glance
 
 - **Focus** — Scalable APIs, event-driven back-ends, and fast web products
-- **Experience** — 3+ years delivering production systems (`Python`, `TypeScript`, `Go`)
 - **Education** — B.Sc. in Software Engineering @ FIAP (`9.83 / 10` GPA)
 - **Setup** — Arch Linux · Clean Architecture · Containerized workflows
 
